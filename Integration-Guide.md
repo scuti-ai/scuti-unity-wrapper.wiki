@@ -17,7 +17,7 @@
 ![image](https://user-images.githubusercontent.com/16213480/75078838-f8569080-54c3-11ea-9b38-b9903abd3063.png)
 
 ## Project Integration
-1. Add the Unity SDK to your project using Unity Package Manager. Here are Unity's [instructions for adding packages from Github](https://docs.unity3d.com/Manual/upm-ui-giturl.html).  Here is the URL to use: https://github.com/scuti-ai/scuti-sdk.git    You can add #Staging to the end to point to our test environment or leave it pointing to the main branch for production.
+1. Add the Unity SDK to your project using Unity Package Manager. Here are Unity's [instructions for adding packages from Github](https://docs.unity3d.com/Manual/upm-ui-giturl.html).  Here is the URL to use: https://github.com/scuti-ai/scuti-unity-wrapper.git    You can add #Staging to the end to point to our test environment or leave it pointing to the main branch for production.
 2. Settings panel should automatically appear after you import the package. You can also revisit the settings page by opening Scuti->Configuration in the top panel of Unity.  Enter your AppId in the settings panel.
 
 ![image](https://user-images.githubusercontent.com/16213480/75078906-26d46b80-54c4-11ea-8ca9-4636f9c1d3d4.png)
