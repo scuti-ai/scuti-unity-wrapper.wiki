@@ -33,7 +33,41 @@ Unity does not give the option to automatically update from GitHub. Instead they
 
 We recommend server integration for security purposes. To completed the server integration follow these steps:
 
-1. COMING SOON!
+1. When onScutiExchange is called, it will provide the following params in the payload:
+
+`interface payload {
+id: string; // transactionId
+scutisSpent: number;
+currencyEarned: number;
+currencyName: string;
+}`
+
+2. These parameters can be used and passed to your own API’s in order to run the below validation and award appropriate currency to the user.
+3. Upon receipt of this call, it is recommended to confirm the transaction with our server. To do this run a GET command to
+
+` https://commerce.staging.scuti.dev/game/currency-exchange-details/transactionID `
+
+4. Replace TransactionID with the id string passed by the ExchangePayload.
+5. For authorization use Bearer as follows
+
+` {
+"Authorization": "Bearer {SECRET_KEY generated on Dashboard}",
+} `
+
+6. SERCRET_KEY is available in the games dashboard when selecting your game.
+7. Example Response:
+
+` {
+"id": "7dc18a76-4fb0-4425-b999-db03f2afef44",
+"gameId": "6db28ef4-69b0-421a-9344-31318f898790",
+"userId": "6cba4bc5-7a81-46c6-ac23-214c53d369fd",
+"scutisSpent": 15138,
+"currencyName": "UBC Coin",
+"currencyEarned": 3028,
+"userEmail": "andrew@tigerj.net"
+} `
+
+***Note: we are in process of developing an additional confirmation call back from the game to confirm the transaction is complete and successful.***
 
 
 ## Client-Side Currency Award Integration
