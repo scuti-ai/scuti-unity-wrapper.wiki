@@ -2,6 +2,7 @@ This Wiki describes how to create your own ScutiButton (such as for 3D view or N
 
 **Short Answer:**
 1. Add ScutiButton to your desired gameObject using AddComponent. 
+
 ![image](https://user-images.githubusercontent.com/16213480/217674918-86a354c0-c86d-4b66-b970-557713a3ab0f.png)
 
 
