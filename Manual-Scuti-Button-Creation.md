@@ -16,17 +16,24 @@ This Wiki describes how to create your own ScutiButton (such as for 3D view or N
 
  
 **Long Answer**
-If you want to write your own scuti button sctipt you should know, to open the store you have to create a function that must be called on button pressed, this function should call ScutiSDK.Instance.LoadUI();
-`using UnityEngine;`
-`using Scuti;`
-``
-`public class MyScutiButton : MonoBehaviour`
-`{`
-    `public void OnClick()`
-    `{`
-        `ScutiSDK.Instance.LoadUI();`
-    `}`
-`}`
+If you want to write your own scuti button sctipt you should know, to open the store you have to create a function that must be called on button pressed, this function should call 
+
+'ScutiSDK.Instance.LoadUI();
+using UnityEngine;
+using Scuti;
+
+public class MyScutiButton : MonoBehaviour
+{
+    public void OnClick()
+    {
+        ScutiSDK.Instance.LoadUI();
+    }
+}'
+
+
+
+
+
 
 You can take as base the code of ScutiButton.cs to write your own:
 if you want to have notifications for New Items and for Rewards you should create variables to have instances of the gameobjects
