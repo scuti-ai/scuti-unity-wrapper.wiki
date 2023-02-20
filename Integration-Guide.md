@@ -1,3 +1,12 @@
+## Supported Platforms
+- iOS
+- Android
+- Windows UWP -> Please request access.
+
+Roadmap:
+- PC
+- WebGL
+
 ## Request Access
 1. Request Access to Scuti by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
 2. You will receive an e-mail once you have been granted access.
