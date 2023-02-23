@@ -34,6 +34,9 @@ Roadmap:
 3. Hit Save Configuration
 4. Open your game's store scene or prefab. Click the 'Create Scuti' button. This will add the Scuti store to your project. You can then position this prefab wherever you need in the scene or menu. 
 5. The last step is setting up the currency exchange which can either be done by the client or on the server. We recommend the server integration to prevent hacking. 
+6. Go to Edit->Project Settings->Player->Other Settings set `Internet Access` to `Required`
+
+![InternetAccessRequire](https://user-images.githubusercontent.com/19750925/220999892-6ace73d3-5573-44fc-8f2e-ccbd6f5b1514.jpg)
 
 ## Updating the SDK
 Unity does not give the option to automatically update from GitHub. Instead they say you must either re-add the SDK to the project (simply remove the SDK and then add it back from within the package manager). Or you can manually update the version number in the manifest.json. 
