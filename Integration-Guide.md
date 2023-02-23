@@ -34,7 +34,7 @@ Roadmap:
 3. Hit Save Configuration
 4. Open your game's store scene or prefab. Click the 'Create Scuti' button. This will add the Scuti store to your project. You can then position this prefab wherever you need in the scene or menu. 
 5. The last step is setting up the currency exchange which can either be done by the client or on the server. We recommend the server integration to prevent hacking. 
-6. Go to Edit->Project Settings->Player->Other Settings set `Internet Access` to `Required`
+6. Go to Edit->Project Settings->Player->Other Settings set `Internet Access` to `Require`
 
 ![InternetAccessRequire](https://user-images.githubusercontent.com/19750925/220999892-6ace73d3-5573-44fc-8f2e-ccbd6f5b1514.jpg)
 
