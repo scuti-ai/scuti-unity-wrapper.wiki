@@ -26,7 +26,7 @@ Roadmap:
 ![image](https://user-images.githubusercontent.com/16213480/75078838-f8569080-54c3-11ea-9b38-b9903abd3063.png)
 
 ## Project Integration
-1. Add the Unity SDK to your project using Unity Package Manager. Here are Unity's [instructions for adding packages from Github](https://docs.unity3d.com/Manual/upm-ui-giturl.html).  Here is the URL to use: https://github.com/scuti-ai/scuti-unity-wrapper.git    You can add #Staging to the end to point to our test environment or leave it pointing to the main branch for production.
+1. Add the Unity SDK to your project using Unity Package Manager. Here are Unity's [instructions for adding packages from Github](https://docs.unity3d.com/Manual/upm-ui-giturl.html).  Here is the URL to use: https://github.com/scuti-ai/scuti-unity-wrapper.git    You can add #Staging to the end to point to our test environment or leave it pointing to the main branch for production. (Please note that older versions of Unity such as 2018 do not accept the URL in the package manager. See below for additional download options)
 2. Settings panel should automatically appear after you import the package. You can also revisit the settings page by opening Scuti->Configuration in the top panel of Unity.  Enter your AppId in the settings panel.
 
 ![image](https://user-images.githubusercontent.com/16213480/75078906-26d46b80-54c4-11ea-8ca9-4636f9c1d3d4.png)
@@ -37,6 +37,9 @@ Roadmap:
 6. Go to Edit->Project Settings->Player->Other Settings and set `Internet Access` to `Require`
 
 ![InternetAccessRequire](https://user-images.githubusercontent.com/19750925/220999892-6ace73d3-5573-44fc-8f2e-ccbd6f5b1514.jpg)
+
+## Additional Download Options
+For older versions of Unity such as 2018 you will not be able to use the package manager to point directly at a giturl. Instead, download the repository to your machine. Copy the Scuit folder and the ScutiSDK.asmdef and paste them in your plugins folder. You will also need TextMeshPro and NewtonsoftJSON: https://github.com/jilleJr/Newtonsoft.Json-for-Unity
 
 ## Updating the SDK
 Unity does not give the option to automatically update from GitHub. Instead they say you must either re-add the SDK to the project (simply remove the SDK and then add it back from within the package manager). Or you can manually update the version number in the manifest.json. 
@@ -99,3 +102,7 @@ Add a listener for any Scutis exchanged. Ensure you only add this once. It is be
 ## Testing
 
 Once you have followed the steps above you can test by running your application and navigating to the Scuti button in your UI. Click the button and the Scuti Store should take over the screen. 
+
+## Example
+This example was created to test Unity 2018 on 5/8/2023. It will not be kept up to date but it can be used as a reference: https://github.com/scuti-ai/ScutiUnityTest
+
