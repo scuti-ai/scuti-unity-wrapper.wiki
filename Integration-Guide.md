@@ -82,10 +82,7 @@ currencyName: string;
 "userEmail": "andrew@tigerj.net"
 } `
 
-***Note: we are in process of developing an additional confirmation call back from the game to confirm the transaction is complete and successful.***
-
-## Server-Side Currency Award Integration
-Make sure you pass in your user's game Id. You can do this by using the following on a monobehavior that is in your initial scene when first loading your application. Alternatively, if you don't know the userId at this time you can set it when they log in. It just can not be set before the OnStoreReady event. 
+8. Make sure you pass in your user's game Id into the SDK. You can do this by using the following on a monobehavior that is in your initial scene when first loading your application. Alternatively, if you don't know the userId at this time you can set it when they log in. It just can not be set before the OnStoreReady event. 
 
 `
  void Start()
@@ -99,6 +96,7 @@ Make sure you pass in your user's game Id. You can do this by using the followin
     }
 `
 
+***Note: we are in process of developing an additional confirmation call back from the game to confirm the transaction is complete and successful.***
 
 ## Client-Side Currency Award Integration
 
