@@ -84,8 +84,7 @@ currencyName: string;
 
 8. Make sure you pass in your user's game Id into the SDK. You can do this by using the following on a monobehavior that is in your initial scene when first loading your application. Alternatively, if you don't know the userId at this time you can set it when they log in. It just can not be set before the OnStoreReady event. 
 
-`
- void Start()
+`void Start()
 {
  ScutiSDK.Instance.OnStoreReady += StoreReady;
 }
@@ -93,8 +92,7 @@ currencyName: string;
  private void StoreReady()
     {
         ScutiSDK.Instance.SetUserId("abc");
-    }
-`
+    }`
 
 ***Note: we are in process of developing an additional confirmation call back from the game to confirm the transaction is complete and successful.***
 
