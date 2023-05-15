@@ -87,12 +87,11 @@ currencyName: string;
 `void Start()
 {
  ScutiSDK.Instance.OnStoreReady += StoreReady;
-}
-
- private void StoreReady()
+}`
+` private void StoreReady()
     {
         ScutiSDK.Instance.SetUserId("abc");
-    }`
+    } `
 
 ***Note: we are in process of developing an additional confirmation call back from the game to confirm the transaction is complete and successful.***
 
