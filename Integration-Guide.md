@@ -8,7 +8,7 @@ Roadmap:
 - WebGL
 
 ## Request Access
-1. Request Access to Scuti by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
+1. Request Access to Scuti by visiting [scuti.store](https://scuti.store/)
 2. You will receive an e-mail once you have been granted access.
 
 
