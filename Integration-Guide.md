@@ -99,7 +99,19 @@ currencyName: string;
 
 We recommend server integration for security purposes.  If that is not an option then here are the client-side currency reward instructions:
 
-Add a listener for any Scutis exchanged. Ensure you only add this once. It is best to add it in a location that will always be available and listening while the Scuti store is active (a menu controller for instance). 
+First you need to pass in your user's game Id into the SDK. You can do this by using the following on a monobehavior that is in your initial scene when first loading your application. Alternatively, if you don't know the userId at this time you can set it when they log in. It just can not be set before the OnStoreReady event. 
+
+`void Start()
+{
+ ScutiSDK.Instance.OnStoreReady += StoreReady;
+}`
+` private void StoreReady()
+    {
+        ScutiSDK.Instance.SetUserId("abc");
+    } `
+
+
+Then add a listener for any Scutis exchanged. Ensure you only add this once. It is best to add it in a location that will always be available and listening while the Scuti store is active (a menu controller for instance). 
 
 
 `ScutiSDK.Instance.OnCurrencyExchanged += OnScutisExchanged`
