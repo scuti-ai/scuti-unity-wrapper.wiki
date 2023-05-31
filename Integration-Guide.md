@@ -116,9 +116,16 @@ Then add a listener for any Scutis exchanged. Ensure you only add this once. It 
 
 `ScutiSDK.Instance.OnCurrencyExchanged += OnScutisExchanged`
 
-`private void OnScutisExchanged(int amount)
+`private void OnScutisExchanged(string payload)
 {
    // award currency here
+}`
+
+`interface payload {
+id: string; // transactionId
+scutisSpent: number;
+currencyEarned: number;
+currencyName: string;
 }`
 
 ## Testing
