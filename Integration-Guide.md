@@ -2,10 +2,10 @@
 - iOS
 - Android
 - Windows UWP -> Please request access.
+- WebGL (special instructions below)
 
 Roadmap:
 - PC
-- WebGL
 
 ## Request Access
 1. Request Access to Scuti by visiting [scuti.store](https://scuti.store/)
@@ -135,3 +135,17 @@ Once you have followed the steps above you can test by running your application 
 ## Example
 This example was created to test Unity 2018 on 5/8/2023. It will not be kept up to date but it can be used as a reference: https://github.com/scuti-ai/ScutiUnityTest
 
+## WebGL
+For WebGL you will need to complete the following:
+1. At the top of the Unity window, find the "Scuti" menu. Click on the "Scuti" menu to reveal its options.
+2. In the Scuti menu, select "Copy WebGL Template."
+
+This action will create a copy of the Scuti WebGL template in the Assets folder, which is essential for setting up your WebGL build correctly.
+Make sure that there is no other folder called WebGLTemplates
+
+3. Configure Build Settings. This is where you'll specify whether your project is using Unity 2020 or newer. Under the "Builds" section, locate the "Resolution and Presentation" options. You'll see two templates available: "unity-webview" and "unity-webview-2020."
+
+For Projects using Unity 2020 or Newer:
+Select "unity-webview-2020."
+For Projects using Older Versions of Unity:
+Choose "unity-webview."
